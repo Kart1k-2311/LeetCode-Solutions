@@ -176,6 +176,7 @@ Progress:
 | [0342-power-of-four](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0371-sum-of-two-integers) |
+| [0372-super-pow](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0372-super-pow) |
 | [0412-fizz-buzz](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0728-self-dividing-numbers](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0728-self-dividing-numbers) |
@@ -272,6 +273,7 @@ Progress:
 | ------- |
 | [0148-sort-list](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0372-super-pow](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0372-super-pow) |
 ## Counting
 |  |
 | ------- |
@@ -384,4 +386,12 @@ Progress:
 | [0020-valid-parentheses](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Kart1k-2311/LeetCode-Solutions/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
